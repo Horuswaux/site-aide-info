@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Aide Informatique</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <!-- HEADER -->
+  <header class="fixed w-full bg-white/80 backdrop-blur shadow-sm p-4 flex justify-between z-50">
+    <h1 class="font-bold text-xl">💻 Aide Informatique</h1>
+    <a href="#contact" class="text-blue-500">Contact</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-b from-white to-gray-100">
+    
+    <h2 class="text-4xl font-bold mb-4 fade-in">
+      Aide Informatique à domicile
+    </h2>
+
+    <p class="mb-6 fade-in">
+      Dépannage rapide à Rabastens et Couffouleux 🚀
+    </p>
+
+    <a
+      href="https://calendar.app.google/24GVxFsntEgJ5kR87"
+      target="_blank"
+      class="bg-blue-500 text-white px-6 py-3 rounded-xl shadow-lg hover:scale-110 transition fade-in"
+    >
+      Prendre rendez-vous
+    </a>
+
+  </section>
+
+  <!-- SERVICES -->
+  <section class="p-10 grid md:grid-cols-3 gap-6">
+
+    <div class="p-6 rounded-2xl shadow hover:shadow-xl hover:-translate-y-3 transition fade-in">
+      <h3 class="font-bold text-xl mb-2">🔧 Dépannage</h3>
+      <p>PC lent, virus, bugs</p>
+    </div>
+
+    <div class="p-6 rounded-2xl shadow hover:shadow-xl hover:-translate-y-3 transition fade-in">
+      <h3 class="font-bold text-xl mb-2">📚 Cours</h3>
+      <p>Débutants, seniors</p>
+    </div>
+
+    <div class="p-6 rounded-2xl shadow hover:shadow-xl hover:-translate-y-3 transition fade-in">
+      <h3 class="font-bold text-xl mb-2">🖨️ Installation</h3>
+      <p>Logiciels, imprimantes, box</p>
+    </div>
+
+  </section>
+
+  <!-- TARIFS -->
+  <section class="bg-gray-100 p-10 text-center fade-in">
+    <h2 class="text-3xl font-bold mb-4">Tarifs</h2>
+    <p class="text-xl">30€ / heure</p>
+    <p>Déplacement inclus</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="p-10 text-center fade-in">
+    <h2 class="text-3xl font-bold mb-4">Contact</h2>
+
+    <p class="mb-4">📞 07 44 42 40 18</p>
+
+    <a
+      href="tel:0744424018"
+      class="bg-green-500 text-white px-6 py-3 rounded-xl hover:scale-105 transition"
+    >
+      Appeler maintenant
+    </a>
+  </section>
+
+  <!-- WHATSAPP BUTTON -->
+  <a
+    href="https://wa.me/33744424018?text=Bonjour%20je%20souhaite%20prendre%20un%20rendez-vous"
+    target="_blank"
+    class="fixed bottom-5 right-5 bg-green-500 text-white p-4 rounded-full shadow-lg hover:scale-110 transition"
+  >
+    💬
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-white text-center p-4">
+    © 2026 Aide Informatique
+  </footer>
+
+  <!-- SCRIPT ANIMATION -->
+  <script>
+    const elements = document.querySelectorAll(".fade-in");
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    });
+
+    elements.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
